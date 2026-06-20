@@ -1,0 +1,415 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+.ParentNav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 28px;
+  font-weight: 700;
+  font-family: "Poppins", sans-serif;
+
+  padding: 10px;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  background-color: #1e293b;
+  color: white;
+}
+
+.k {
+  color: #22c55e;
+}
+.nav-link {
+  color: white;
+  text-decoration: none;
+}
+.resume {
+  color: white;
+  text-decoration: none;
+}
+.nav {
+  width: 900px;
+  display: flex;
+  justify-content: space-between;
+  color: white;
+}
+.menu {
+  padding-right: 10px;
+  display: none;
+}
+.about {
+  color: black;
+  flex-basis: 50%;
+}
+
+.about h3{
+    font-size: 24px;
+    color: #22c55e;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.about h1{
+    font-size: 55px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.about .p{
+    font-size: 18px;
+    line-height: 1.8;      
+    letter-spacing: 0.5px; 
+    word-spacing: 2px;     
+    margin-top: 15px;
+    text-align: justify;
+}
+.home-container{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-top: 50px;
+    width: 100%;
+    margin-top: 200px;
+}
+.image-container img{
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    flex-basis: 50%;
+}
+.p1{
+    display: none;
+}
+#education {
+    padding: 40px 20px;
+}
+
+#education h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.education-item {
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.education-item h3 {
+    margin-bottom: 10px;
+}
+
+.education-item p {
+    margin: 5px 0;
+}
+.resume-btn{
+    display: none;
+}
+.resume-btn1{
+       display: inline-block;
+    padding: 12px 24px;
+    background: #22c55e;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    margin-left: 30px;
+    width: 200px;
+}
+  .pedu{
+    width: 100%;
+    border: 2px solid;
+    margin-top: 60px;
+    overflow: hidden;
+    padding: 20px;
+  }
+  #education {
+    padding: 40px 20px;
+}
+
+.skill1{
+    margin:0px 0px 30px 30px;
+}
+
+#education h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.education-item {
+    
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    line-height: 40px;
+    margin: 0px;
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+}
+.skill-item{
+     padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    line-height: 40px;
+    margin: 0px;
+    background-color: #1e293b;
+    color: white;
+    line-height: 50px;
+    text-align: center;
+}
+
+.education-item h3 {
+    margin-bottom: 10px;
+}
+
+.education-item p {
+    margin: 5px 0;
+}
+#contact{
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contact-container{
+    max-width: 600px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 12px;
+    background: #1e293b;
+    color: white;
+}
+
+.contact-container p{
+    margin: 12px 0;
+    font-size: 18px;
+}
+
+.social-links{
+    margin-top: 20px;
+}
+
+.social-links a{
+    text-decoration: none;
+    color: #22c55e;
+    margin: 0 15px;
+    font-weight: 600;
+}
+
+.social-links a:hover{
+    text-decoration: underline;
+}
+.contactparent{
+    margin-top: 200px;
+}
+.Resume{
+    margin-top: 250px;
+}
+.resumechild{
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    line-height: 40px;
+    margin: 0px;
+    background-color: #1e293b;
+    color: white;
+    line-height: 50px;
+   height: 250px;
+    text-align: center;
+    margin: 50px;
+    padding: 50px;
+}
+
+
+.cot{
+    margin: 20px;
+}
+@media screen and (max-width: 768px) {
+  .parent {
+    width: 100%;
+  }
+  .ParentNav {
+    margin: 0px;
+    padding: 0px;
+    width: 100vw;
+
+    position: fixed;
+
+    padding: 0px 20px 0px 20px;
+  }
+
+  .p {
+    display: none;
+  }
+  .home-parent {
+    width: 100vw;
+    margin-top: 20%;
+    height: auto;
+    overflow: hidden;
+  }
+  .nav {
+    display: none;
+  }
+  .active {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 80px;
+    right: 60px;
+    background: #1e293b;
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .resume {
+    display: none;
+  }
+
+  .menu {
+    display: block;
+    cursor: pointer;
+  }
+  .home-container {
+    display: grid;
+    grid-row: 1fr 1fr;
+    gap: 50px;
+    margin: 0px;
+    margin-right: 550px;
+    padding: 0px;
+
+    width: 100%;
+  }
+  .image-container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+  .image-container img {
+    width: 300px;
+    height: 300px;
+    margin-left: 5%;
+    flex-basis: 50%;
+    border-radius: 50%;
+  }
+  .about {
+    text-align: center;
+    line-height: 90px;
+  }
+  .p1 {
+    display: block;
+  }
+  .about h1 {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 10px;
+  }
+  .p1 {
+    font-size: 16px;
+    font-weight: 900;
+    line-height: 30px;
+    padding: 0px 10px 0px 10px;
+    margin-bottom: 150px;
+  }
+  .pedu{
+    width: 100%;
+    border: 2px solid;
+    margin-top: 60px;
+    overflow: hidden;
+    padding: 20px;
+  }
+  #education {
+    padding: 40px 20px;
+}
+
+.skill1{
+    margin:0px 0px 30px 30px;
+}
+
+#education h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.education-item {
+    
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    line-height: 40px;
+    margin: 0px;
+    background-color: #1e293b;
+    color: white;
+}
+.skill-item{
+      padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    line-height: 40px;
+    margin: 0px;
+    background-color: #1e293b;
+    color: white;
+    width: 290px;
+}
+
+.education-item h3 {
+    margin-bottom: 10px;
+}
+
+.education-item p {
+    margin: 5px 0;
+}
+.resume-btn{
+    display: inline-block;
+    padding: 12px 24px;
+    background: #22c55e;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    margin-left: 30px;
+    width: 200px;
+    
+}
+
+.resume.resume-btn:hover{
+    background: #16a34a;
+    transform: translateY(-3px);
+}
+
+.resume-btn:active{
+    transform: translateY(0);
+}
+.resume-btn{
+display: block;
+}
+.contactparent{
+width: 100%;
+overflow: hidden;
+margin-top: 50%;
+}
+.contact-container{
+    max-width: 500px;
+    margin: auto;
+    
+    padding: 25px;
+    border-radius: 12px;
+    background: #1e293b;
+    color: white;
+}
+
+.resume{
+    display: none;
+}
+}
